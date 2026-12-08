@@ -907,6 +907,14 @@
           url: "https://notlovedbygod.github.io/NOVA/",
           img: "./nova.png",
           tags: []
+        },
+        {
+          name: "InVision",
+          desc: "Оверлей для Valorant: по Alt+F показывает игроков матча — ранг, RR, K/D, скины и пати.",
+          url: "https://github.com/notlovedbygod/InVision/releases/download/v1.0.0/InVision.exe",
+          img: "./invision.png",
+          action: "Скачать для Windows",
+          tags: []
         }
       ],
       support: [
@@ -1083,7 +1091,7 @@
           </div>
           <p class="desc">${escapeHtml(proj.desc)}</p>
           <div class="card-foot">
-            <span class="open">Открыть <span class="arr">↗</span></span>
+            <span class="open">${escapeHtml(proj.action || "Открыть")} <span class="arr">${proj.action ? "↓" : "↗"}</span></span>
             <div class="tags">${tagsHtml}</div>
           </div>
         `;
